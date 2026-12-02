@@ -360,3 +360,11 @@ footer .tiny,.footer-top .text-link,.footer-bottom{color:#ede4d1}
  .ceremony-replay{bottom:18px;left:12px;font-size:9px;padding:9px 12px}
  .landscape-down{bottom:18px}
 }
+
+/* Indicador de lectura visible desde la primera pantalla. */
+.landscape-cover .landscape-down{z-index:5;left:50%;top:clamp(240px,calc(100svh - 175px),680px);bottom:auto;transform:translateX(-50%);width:max-content;height:auto;min-height:54px;max-width:calc(100% - 32px);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;padding:9px 18px 7px;border-radius:32px;background:#f7f2e8f5;box-shadow:0 3px 14px #203d2d20;font-family:var(--sans);font-size:10px;font-weight:600;line-height:1.4;letter-spacing:.025em;text-align:center}
+.landscape-down svg{animation:invite-scroll-nudge 1.8s ease-in-out infinite}
+.landscape-cover .landscape-down:hover{background:#fffaf0}
+@keyframes invite-scroll-nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media(max-width:760px){.landscape-cover .landscape-down{top:clamp(150px,calc(100svh - 155px),650px)}.landscape-cover .ceremony-replay{bottom:8px}}
+@media(prefers-reduced-motion:reduce){.landscape-down svg{animation:none}html{scroll-behavior:auto}}
